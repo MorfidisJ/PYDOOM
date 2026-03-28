@@ -1,0 +1,40 @@
+"""PYDOOM - Game settings and constants."""
+import math
+
+# Display
+WIDTH = 1280
+HEIGHT = 720
+HALF_WIDTH = WIDTH // 2
+HALF_HEIGHT = HEIGHT // 2
+FPS = 60
+TITLE = "PYDOOM - 2.5D Shooter"
+
+# Player
+PLAYER_SPEED = 250.0
+PLAYER_STRAFE = 200.0
+MOUSE_SENS = 0.003
+PLAYER_EYE = 41
+PLAYER_RADIUS = 16
+STEP_HEIGHT = 24
+MAX_HP = 100
+START_AMMO = 25
+
+# Rendering
+FOV = math.radians(72)
+HALF_FOV = FOV / 2
+FOCAL_LEN = HALF_WIDTH / math.tan(HALF_FOV)
+TEX_SIZE = 64
+MAX_DEPTH = 3000.0
+NEAR_Z = 1.0
+
+# Lighting
+AMBIENT = 0.15
+LIGHT_RANGE = 800.0
+
+# Colors
+SKY_TOP = (8, 4, 20)
+SKY_BOT = (35, 18, 50)
+HUD_BG = (20, 20, 30)
+HUD_TEXT = (220, 220, 200)
+HUD_HP = (70, 200, 70)
+HUD_AMMO = (200, 200, 70)
