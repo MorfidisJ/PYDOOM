@@ -286,6 +286,6 @@ stateDiagram-v2
 **Dependencies:** `pygame` only — no external assets, everything is procedurally generated.
 
 ---
-##Author
+## Author
 
 - John Morfidis
